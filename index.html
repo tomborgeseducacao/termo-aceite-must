@@ -139,22 +139,6 @@
 
 </div>
 
-<script>
-// Registra acesso no CountAPI
-const NAMESPACE = 'tomborges-must';
-const today = new Date().toISOString().split('T')[0];
-
-async function registrarAcesso() {
-  try {
-    await fetch('https://api.countapi.xyz/hit/' + NAMESPACE + '/termo-aceite-total');
-    await fetch('https://api.countapi.xyz/hit/' + NAMESPACE + '/termo-aceite-' + today);
-    // Salva log local para referência
-    const logs = JSON.parse(localStorage.getItem('access_log') || '[]');
-    logs.push({ time: new Date().toLocaleString('pt-BR') });
-    localStorage.setItem('access_log', JSON.stringify(logs.slice(-100)));
-  } catch(e) {}
-}
-registrarAcesso();
-</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="900596cf-12ec-40f2-aa1c-fa6f557cb8bf"></script>
 </body>
 </html>
